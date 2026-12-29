@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mbarkalhmwdy473-jpg.github.io/qimmat-itr/sitemap.xml
